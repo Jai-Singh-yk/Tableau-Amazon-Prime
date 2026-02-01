@@ -14,7 +14,6 @@ It enables quick analysis of:
 - Global content availability  
 - Detailed metadata for individual titles  
 
-The project emphasizes **advanced visualization, interactivity, and data storytelling** using Tableau.
 
 ---
 
